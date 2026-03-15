@@ -6,7 +6,8 @@ export default function App(){
 
 const entryElement = data.map((entry) => {
   return (
-    <Entry 
+    <Entry
+        key = {entry.id} 
         img ={entry.image}
         googleMapLink = {entry.googleMapsLink}
         country = {entry.country}

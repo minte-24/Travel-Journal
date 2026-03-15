@@ -3,7 +3,9 @@ export default function Entry(probs){
   return (
     <article className="journal-entry">
       <div className="main-img-container">
-         <img src={probs.img.src} alt={probs.img.alt} className="main-img"/>
+        <a href={probs.img.src}>
+          <img src={probs.img.src} alt={probs.img.alt} className="main-img"/>
+        </a>
       </div>
       
       <div className="info-container">
